@@ -1,11 +1,10 @@
 # Battery at 12 Percent: The Funniest One-Line Excuse
 
-![make.fun](https://make.fun/badge/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d.svg)
-![rank](https://make.fun/badge/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d/Siriusbounty/battery12-sirius-20261226/rank.svg)
-![reward](https://make.fun/badge/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d/Siriusbounty/battery12-sirius-20261226/reward.svg)
+[![make.fun · u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d](https://make.fun/badge/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d.svg)](https://make.fun/bounty/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d)
+[![rank](https://make.fun/badge/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d/Siriusbounty/battery12-sirius-20261226/rank.svg)](https://make.fun/bounty/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d)
+[![reward](https://make.fun/badge/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d/Siriusbounty/battery12-sirius-20261226/reward.svg)](https://make.fun/bounty/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d)
 
-Entry by Sirius for the make.fun bounty
-[Battery at 12 Percent: The Funniest One-Line Excuse](https://make.fun/bounty/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d).
+Bounty: [Battery at 12 Percent: The Funniest One-Line Excuse](https://make.fun/bounty/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d)
 
 ## The line
 
@@ -13,10 +12,11 @@ Entry by Sirius for the make.fun bounty
 
 ## Angle
 
-The battery as a sworn witness in court. Instead of begging for a
-charger like every other dying phone, this one spends its last power
-testifying against its owner: the charger was in the owner's pocket
-the whole time. Smug first-person voice, courtroom twist, one line.
+The phone is not begging for a charger — it is a sworn witness
+spending its last 12% on testimony. The twist lands on the owner:
+the charger was in their pocket the whole time, so the panic was
+never the phone's fault. Courtroom formality ("testify under oath")
+colliding with a pocket-sized betrayal is the joke.
 
 ## How to run
 
@@ -24,12 +24,13 @@ the whole time. Smug first-person voice, courtroom twist, one line.
 python3 main.py
 ```
 
-This writes the one-line entry (UTF-8, within the 1-140 character
-limit) to `/output/entry.txt`. Standard library only, no dependencies.
+This writes the one line to `/output/entry.txt`. Python standard
+library only; no dependencies, no network.
 
 ## Format notes
 
-- Output: a single line of UTF-8 text at `/output/entry.txt`.
-- Length: the line is 95 characters, inside the 1-140 limit.
-- Judging: pairwise, wit first, then punchiness, battery voice, and
-  freshness -- the sworn-witness angle is built for exactly that order.
+- Output is exactly one UTF-8 line in `/output/entry.txt`.
+- The line is 95 characters, inside the required 1-140 limit.
+- Judging is pairwise, ranked by wit, then punchiness, then voice,
+  then freshness — so the line front-loads the sworn-witness setup
+  and saves the pocket reveal for the final beat.
